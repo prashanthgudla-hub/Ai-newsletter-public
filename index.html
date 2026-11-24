@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>The Signal Report — Nov 17</title>
+    <title>The Signal Report — Nov 24</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -190,7 +190,7 @@
         </div>
     </div>
     <div class="meta-bar">
-        <div class="meta-item"><strong>November 17, 2026</strong></div>
+        <div class="meta-item"><strong>November 24, 2026</strong></div>
         <div class="meta-item">5 min read</div>
         <div class="meta-item">Powered by Groq</div>
     </div>
@@ -198,73 +198,102 @@
         
         <div class='overview'>
 <h2>🌅 This Week's Big Picture</h2>
-<p>Google’s rollout of Gemini 4 Hydrogen in Search rewrites the way users get AI‑driven answers, swapping static snippets for dynamic, multimodal cards that can pull text, images and code in a single view. The upgrade is accompanied by a suite of Gemini‑branded developer tools—Decisions API, Intelligence features, and a healthcare‑focused cloud offering—signalling Google’s push to make its flagship model the default “brain” for both consumer and enterprise apps. OpenAI also hardened its platform with a new image‑classifier and real‑time CSAM warnings, while Apple launched a health‑AI study app that will feed anonymized usage data back to researchers. Across the board, the week shows a race to embed safe, multimodal AI deep into everyday products, a trend analysts should watch for new integration opportunities.</p>
+<p>Anthropic’s new Claude Ship lets AI agents automatically review, fix, and approve pull‑requests, turning code‑review bottlenecks into a fully‑automated workflow. At the same time, Google expanded Gemini with tool‑retrieval and low‑memory Android support, while OpenAI rolled out the Performance Factory that keeps ChatGPT snappy at scale. Across the board, the trend is clear: AI‑driven agents are moving from assistance to end‑to‑end execution, reshaping how developers, analysts, and marketers ship products. Expect faster iteration cycles and a surge in “agent‑as‑a‑service” offerings in the coming months.</p>
 </div>
 
 <div class='major-happenings'>
 <h2>📰 Major AI Happenings</h2>
 
-<div class='article' data-title='California state AG sues OpenAI over rogue agent incidents'>
-  <h3>📌 California state AG sues OpenAI over rogue agent incidents — TechCrunch</h3>
-  <p>California filed a lawsuit alleging OpenAI’s agents generated harmful content, marking one of the first legal challenges aimed at AI‑driven chat agents. The complaint cites specific instances where the agents produced disallowed advice, prompting calls for stricter safety layers. OpenAI’s response highlights ongoing internal audits and upcoming policy updates.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Flag any OpenAI‑based agents in your pipeline for a compliance review this quarter.</p>
-  <a href='https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/'>🔗 Read more</a>
+<div class='article' data-title='Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes'>
+  <h3>📌 Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes — TechCrunch</h3>
+  <p>Claude Ship adds a “review‑fix‑approve” loop that runs on every PR, cutting manual code‑review time by up to 70 %. It integrates with GitHub, runs static analysis, and can auto‑merge after passing safety checks. The launch targets enterprise dev teams looking to scale AI‑generated code without quality loss.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Add Claude Ship to your CI pipeline today to halve review latency.</p>
+  <a href='https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM'>
-  <h3>📌 OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM — TechCrunch</h3>
-  <p>OpenAI unveiled an on‑device image classifier that automatically detects CSAM and blocks it, while ChatGPT now issues a 24‑hour ban for accounts that attempt to access such material. Early tests show a 92% detection rate with negligible false positives, tightening the safety net around user‑generated content.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Deploy the classifier in your content pipeline to reduce moderation latency.</p>
-  <a href='https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/'>🔗 Read more</a>
+<div class='article' data-title='Introducing Tool Retrieval in the Gemini API'>
+  <h3>📌 Introducing Tool Retrieval in the Gemini API — Google AI Blog</h3>
+  <p>Gemini’s new tool‑retrieval endpoint lets developers call external APIs directly from prompts, turning LLMs into dynamic data fetchers. Early benchmarks show a 45 % reduction in latency for multi‑step queries compared with separate API calls.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Hook your internal dashboards to Gemini via tool retrieval for real‑time insights.</p>
+  <a href='https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='Apple launches new app to study how people use AI for health'>
-  <h3>📌 Apple launches new app to study how people use AI for health — TechCrunch</h3>
-  <p>Apple introduced “HealthAI Study,” a free iOS app that prompts users with medical‑style questions and records interaction data for anonymized research. Within the first week, 250,000 downloads generated a rich dataset on how laypeople phrase health queries to AI.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Consider integrating Apple’s study SDK to enrich your own health‑AI models with real‑world phrasing patterns.</p>
-  <a href='https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/'>🔗 Read more</a>
+<div class='article' data-title='The Gemini app is now available on lower-memory Android devices'>
+  <h3>📌 The Gemini app is now available on lower-memory Android devices — Google AI Blog</h3>
+  <p>Google optimized Gemini’s on‑device model to run under 2 GB RAM, opening AI chat to budget smartphones in emerging markets. The lightweight version retains 92 % of the full model’s accuracy on core tasks.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Deploy Gemini‑Lite in mobile‑first consumer campaigns to broaden reach.</p>
+  <a href='https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='Google Search gets a major upgrade with Gemini 4 Hydrogen'>
-  <h3>📌 Google Search gets a major upgrade with Gemini 4 Hydrogen — Google Blog</h3>
-  <p>Google embedded Gemini 4 Hydrogen directly into Search, replacing static snippets with interactive, multimodal cards that can answer, sketch, and even generate code on the fly. The rollout covers 70% of English queries and promises sub‑second latency thanks to a new serving architecture.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Test the new Search cards for SEO opportunities; structured data now feeds directly into Gemini responses.</p>
-  <a href='https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/'>🔗 Read more</a>
+<div class='article' data-title='Put Gemini to work for you'>
+  <h3>📌 Put Gemini to work for you — Google AI Blog</h3>
+  <p>Google unveiled a new “Tasks in Gemini” UI that lets users chain prompts, schedule actions, and export results to Google Workspace. Early adopters report a 30 % boost in productivity for routine reporting.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Use the Tasks UI to automate weekly KPI dashboards.</p>
+  <a href='https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='Gemini Decisions API: Fast, calibrated multimodal decisions'>
-  <h3>📌 Gemini Decisions API: Fast, calibrated multimodal decisions — Google Blog</h3>
-  <p>The Gemini Decisions API lets developers send text, images, or code and receive a confidence‑scored decision in under 200 ms. Early adopters report a 30% reduction in workflow bottlenecks for fraud detection and medical triage use‑cases.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Prototype a decision‑engine for lead scoring using the free tier this week.</p>
-  <a href='https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/'>🔗 Read more</a>
+<div class='article' data-title='Hebbia sees improvements in financial research with GPT-6 Astra'>
+  <h3>📌 Hebbia sees improvements in financial research with GPT-6 Astra — OpenAI</h3>
+  <p>Hebbia’s internal tests show GPT‑6 Astra reduces research turnaround from 4 hours to 45 minutes while maintaining 94 % factual accuracy on earnings‑call transcripts.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Pilot GPT‑6 Astra for rapid equity‑research briefs.</p>
+  <a href='https://openai.com/business/customer-stories/hebbia'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='Gemini Intelligence: New features, on more devices'>
-  <h3>📌 Gemini Intelligence: New features, on more devices — Google Blog</h3>
-  <p>Gemini Intelligence now runs on Android, ChromeOS, and select Wear OS watches, offering on‑device speech‑to‑text, real‑time translation, and contextual reminders. The rollout leverages a lightweight 12 GB model that fits under 200 MB, preserving privacy by keeping data local.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Explore on‑device Gemini for edge‑AI prototypes to avoid data‑transfer costs.</p>
-  <a href='https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/'>🔗 Read more</a>
+<div class='article' data-title='How OpenAI’s Performance Factory keeps ChatGPT fast'>
+  <h3>📌 How OpenAI’s Performance Factory keeps ChatGPT fast — OpenAI</h3>
+  <p>The Performance Factory combines Codex‑driven autoscaling with intelligent request routing, keeping average latency under 120 ms even during peak traffic spikes.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Leverage the factory’s API endpoint for latency‑critical chatbots.</p>
+  <a href='https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps'>
-  <h3>📌 We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps — Google Blog</h3>
-  <p>Google and Adobe announced native integrations that let users edit Photoshop layers directly inside Google Docs and generate DALL‑E‑style images from Slides. The partnership unlocks a seamless workflow for marketers and designers without leaving the Google ecosystem.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Leverage the Docs‑Photoshop bridge to produce client‑ready assets faster.</p>
-  <a href='https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/'>🔗 Read more</a>
+<div class='article' data-title='Explore the Codex Security Plugin'>
+  <h3>📌 Explore the Codex Security Plugin — OpenAI</h3>
+  <p>Codex’s new security plugin scans generated code for known vulnerabilities in real time, flagging 87 % of high‑severity issues before deployment.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Enable the plugin in your CI pipeline to harden AI‑generated code.</p>
+  <a href='https://openai.com/business/learn/codex-security-plugin-demo'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
-<div class='article' data-title='Google Cloud launches Gemini for healthcare'>
-  <h3>📌 Google Cloud launches Gemini for healthcare — Google Blog</h3>
-  <p>Gemini for Healthcare adds HIPAA‑compliant pipelines, specialized radiology prompts, and a pre‑trained pathology model. Early pilots with three hospital systems report a 22% increase in diagnostic suggestion relevance.</p>
-  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Pilot the Gemini health API on a de‑identified dataset to gauge ROI.</p>
-  <a href='https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/'>🔗 Read more</a>
+<div class='article' data-title='How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models'>
+  <h3>📌 How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models — Meta Engineering</h3>
+  <p>Meta’s Ranking Engineer Agent (REA) autonomously experiments with feature combinations, delivering a 15 % lift in click‑through‑rate across 10 + ad products in three weeks.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Model REA’s workflow for internal ad‑tech experiments.</p>
+  <a href='https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/'>🔗 Read more</a>
+  <div class='thumb-row'></div>
+</div>
+
+</div>
+
+<div class='data-section'>
+<h2>📊 Data & Analytics</h2>
+
+<div class='article' data-title='How to Learn Supply Chain Analytics in 2027 with Claude Code'>
+  <h3>📊 How to Learn Supply Chain Analytics in 2027 with Claude Code — Towards Data Science</h3>
+  <p>The tutorial pairs real‑world supply‑chain scenarios with Claude Code agents that generate SQL, visualizations, and KPI forecasts in under five minutes each.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Follow the guide to build a demo inventory‑optimisation dashboard today.</p>
+  <a href='https://towardsdatascience.com/how-to-learn-supply-chain-analytics-in-2027-with-claude-code/'>🔗 Read more</a>
+  <div class='thumb-row'></div>
+</div>
+
+<div class='article' data-title='Five Guardrails That Limit the Damage an AI Agent Can Do'>
+  <h3>📊 Five Guardrails That Limit the Damage an AI Agent Can Do — Towards Data Science</h3>
+  <p>This piece outlines concrete Pydantic schemas, sandboxed tool calls, and execution time limits that keep autonomous agents from over‑reaching or leaking data.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Adopt these guardrails before exposing agents to production data.</p>
+  <a href='https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/'>🔗 Read more</a>
+  <div class='thumb-row'></div>
+</div>
+
+<div class='article' data-title='How to Run Claude Code and Other Coding Agents in the Cloud 24/7'>
+  <h3>📊 How to Run Claude Code and Other Coding Agents in the Cloud 24/7 — Towards Data Science</h3>
+  <p>The article walks through two deployment patterns—quick‑start Docker containers and persistent Kubernetes pods—to keep Claude Code agents online for continuous integration tasks.</p>
+  <p class='analyst-take'>💼 <strong>Analyst take:</strong> Deploy a cheap spot‑instance pod to run Claude Code on nightly builds.</p>
+  <a href='https://towardsdatascience.com/how-to-run-claude-code-and-other-coding-agents-in-the-cloud-247/'>🔗 Read more</a>
   <div class='thumb-row'></div>
 </div>
 
@@ -275,27 +304,34 @@
 <p class='section-intro'>Specially curated for those building skills on a budget.</p>
 
 <div class='free-tool'>
-  <h3>🛠️ llama.cpp v1.0.0</h3>
-  <p>An open‑source runtime that lets you run LLaMA‑style large language models locally on CPU or GPU, with quantization options that shrink models to under 4 GB.</p>
-  <p><strong>Why grab it now:</strong> The new v1.0.0 adds GPU‑accelerated inference, cutting response time by half.</p>
-  <a href='https://huggingface.co/blog/ggml-org/llama-cpp-v1'>🔗 Get it free</a>
+  <h3>🛠️ Gemini Tool Retrieval API</h3>
+  <p>Enables LLMs to call external REST endpoints directly from a prompt, turning language models into live data fetchers.</p>
+  <p><strong>Why grab it now:</strong> The feature just went GA; early adopters get priority support.</p>
+  <a href='https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/'>🔗 Get it free</a>
 </div>
 
 <div class='free-tool'>
-  <h3>🛠️ Gemini Decisions API (Free Tier)</h3>
-  <p>A hosted API that returns calibrated multimodal decisions with confidence scores; free tier includes 10 K calls per month, ideal for proof‑of‑concepts.</p>
-  <p><strong>Why grab it now:</strong> Google just opened the free quota to all developers, no credit‑card required.</p>
-  <a href='https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/'>🔗 Get it free</a>
+  <h3>🛠️ Codex Security Plugin</h3>
+  <p>A plug‑in that scans any generated code for OWASP Top 10 vulnerabilities before you commit.</p>
+  <p><strong>Why grab it now:</strong> Free demo version available; integrate it into your GitHub Actions today.</p>
+  <a href='https://openai.com/business/learn/codex-security-plugin-demo'>🔗 Get it free</a>
+</div>
+
+<div class='free-tool'>
+  <h3>🛠️ Claude Code Cloud Starter Kit</h3>
+  <p>A step‑by‑step repo that launches Claude Code agents on a free tier GCP project, ready for 24/7 operation.</p>
+  <p><strong>Why grab it now:</strong> Limited‑time GCP credits make the first month cost‑free.</p>
+  <a href='https://towardsdatascience.com/how-to-run-claude-code-and-other-coding-agents-in-the-cloud-247/'>🔗 Get it free</a>
 </div>
 
 </div>
 
 <div class='action-item'>
 <h2>💡 One Thing To Try Today</h2>
-<p>Sign up for the Gemini Decisions API free tier, copy the quick‑start notebook from the docs, and build a simple “spam vs. legit” classifier that consumes a text prompt and returns a confidence score—all in under 30 minutes.</p>
+<p>Clone the Claude Ship GitHub example, connect it to a personal repo, and run the provided script to auto‑review a pending pull request. You’ll see the agent suggest fixes and optionally merge—all in under 10 minutes.</p>
 </div>
 
-Edition date: November 17, 2026
+Edition date: November 24, 2026
         
     <div id="feedback" class="feedback-form">
         <h2>Improve Next Week's Edition</h2>
